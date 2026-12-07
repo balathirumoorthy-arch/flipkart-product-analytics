@@ -66,9 +66,9 @@ flipkart-product-analytics/
 │   └── [Flipkart\_product\_analysis\_Dashboard.ipynb](https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/Flipkart_product_analysis_Dashboard.ipynb)   
 ├── sql/  
 │   ├── [projectflipkart.sql](https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/projectflipkart.sql) │     
-├── app.py  
-├── config.py  
-├── requirements.txt  
+├── python/
+      https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/app.py  
+├── ├── requirements.txt  
 └── README.md
 
 ````
