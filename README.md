@@ -59,17 +59,14 @@ The interactive Streamlit app (`app.py`) provides four main interfaces:
 * **SQL Query Explorer:** Interactive execution engine running predefined business analysis queries directly against MySQL with instant tabular visualization.
 
 # **Repository Architecture**
-flipkart-product-analytics/
- flipkart-product-analytics/
-├── notebooks/
-│   └── Flipkart_product_analysis_Dashboard.ipynb
-├── sql/
-│   └── projectflipkart.sql
-├── python/
-│   └── app.py
-├── requirements.txt
-└── README.md
-
+* 📁 **notebooks/**
+  * [Flipkart_product_analysis_Dashboard.ipynb](https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/notebooks/Flipkart_product_analysis_Dashboard.ipynb)
+* 📁 **sql/**
+  * [projectflipkart.sql](https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/sql/projectflipkart.sql)
+* 📁 **python/**
+  * [app.py](https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/python/app.py)
+* 📄 `requirements.txt`
+* 📄 `README.md`
 ## Setup & Installation Guide
 
 ### Step 1: Environment Setup
