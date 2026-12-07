@@ -92,11 +92,8 @@ Example requirements.txt components:
 
 * `pandas`  
 * `numpy`  
-* `pymysql`  
 * `sqlalchemy`  
 * `streamlit`  
-* `streamlit-option-menu`  
-* `plotly`  
 * `seaborn`  
 * `matplotlib`
 
