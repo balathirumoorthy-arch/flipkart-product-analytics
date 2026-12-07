@@ -66,8 +66,9 @@ flipkart-product-analytics/
 │   ├── [projectflipkart.sql](https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/projectflipkart.sql) │     
 ├──python/
     ├── [app.py](https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/app.py)|
+├── requirements.txt
 └── README.md
-└── requirements.txt  
+
 ## Setup & Installation Guide
 
 ### Step 1: Environment Setup
