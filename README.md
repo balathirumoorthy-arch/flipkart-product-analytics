@@ -60,12 +60,13 @@ The interactive Streamlit app (`app.py`) provides four main interfaces:
 
 # **Repository Architecture**
 flipkart-product-analytics/
-├── notebooks/  
-│   └── [Flipkart\_product\_analysis\_Dashboard.ipynb](https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/Flipkart_product_analysis_Dashboard.ipynb)   
-├── sql/  
-│   ├── [projectflipkart.sql](https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/projectflipkart.sql) │     
-├──python/
-    ├── [app.py](https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/app.py)|
+ flipkart-product-analytics/
+├── notebooks/
+│   └── Flipkart_product_analysis_Dashboard.ipynb
+├── sql/
+│   └── projectflipkart.sql
+├── python/
+│   └── app.py
 ├── requirements.txt
 └── README.md
 
