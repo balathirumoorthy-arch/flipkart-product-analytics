@@ -67,8 +67,8 @@ flipkart-product-analytics/
 ├── sql/  
 │   ├── [projectflipkart.sql](https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/projectflipkart.sql) │     
 ├── python/
-      https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/app.py  
-├── ├── requirements.txt  
+    ├──  https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/app.py  
+├──  requirements.txt  
 └── README.md
 
 ````
