@@ -20,8 +20,8 @@ This project implements an end-to-end data engineering and analytics pipeline le
 | :---- | :---- |
 | **Domain** | E-commerce Analytics & Business Intelligence |
 | **Data Processing & EDA** | Python, Pandas, NumPy, Seaborn, Matplotlib |
-| **Database & SQL Engine** | MySQL, PyMySQL, SQLAlchemy, MySQL Workbench |
-| **Web Application Engine** | Streamlit, `streamlit-option-menu`, Plotly |
+| **Database & SQL Engine** | MySQL,MySQL Workbench, SQLAlchemy |
+| **Web Application Engine** | Streamlit|
 
 # **Implementation Workflow**
 
