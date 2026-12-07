@@ -65,8 +65,7 @@ The interactive Streamlit app (`app.py`) provides four main interfaces:
   * [projectflipkart.sql](https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/sql/projectflipkart.sql)
 * 📁 **python/**
   * [app.py](https://github.com/balathirumoorthy-arch/flipkart-product-analytics/blob/main/python/app.py)
-* 📄 `requirements.txt`
-* 📄 `README.md`
+* 📄 `README.md`(https://github.com/balathirumoorthy-arch/flipkart-product-analytics/edit/main/README.md)
 ## Setup & Installation Guide
 
 ### Step 1: Environment Setup
